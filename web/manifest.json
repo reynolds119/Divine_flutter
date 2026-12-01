@@ -1,0 +1,35 @@
+{
+    "name": "Divine Passport",
+    "short_name": "Divine Passport",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B1530",
+    "theme_color": "#0B1530",
+    "description": "Daily scripture and encouragement from Pure Fire Miracle Ministries International.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
